@@ -1,0 +1,25 @@
+ Volume in drive D is New Volume
+ Volume Serial Number is E6B0-79A0
+
+ Directory of D:\Coding_NoteBook\batch_scripting
+
+19-Dec-25  02:34 PM    <DIR>          .
+18-Dec-25  10:34 PM    <DIR>          ..
+18-Dec-25  11:05 PM               280 commands.bat
+19-Dec-25  02:36 PM                 0 directory.txt
+18-Dec-25  10:50 PM               797 echo.bat
+19-Dec-25  02:32 PM               245 errorlevel.bat
+19-Dec-25  02:17 PM               219 for.bat
+19-Dec-25  02:04 PM                92 function_multiple_param.bat
+19-Dec-25  02:02 PM               118 func_single_param.bat
+19-Dec-25  02:13 PM               251 if.bat
+19-Dec-25  02:03 AM                77 input.bat
+19-Dec-25  02:10 PM               346 local.bat
+18-Dec-25  11:16 PM                78 math.bat
+19-Dec-25  02:36 PM                90 outoutfile.bat
+18-Dec-25  11:08 PM               150 stringConcat.bat
+              13 File(s)          2,743 bytes
+               2 Dir(s)  15,018,893,312 bytes free
+"__________" 
+ Volume in drive D is New Volume
+ Volume Serial Number is E6B0-79A0
